@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jigar — Backend and infrastructure engineer</title>
+  <meta name="description" content="Jigar is a backend and infrastructure engineer who builds the systems behind products: APIs, cloud infrastructure, deployment pipelines and reliable background jobs.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jigar</h1>
+      <p class="role">Backend and infrastructure engineer.</p>
+      <p>Builds the systems behind products: APIs, cloud infrastructure, deployment pipelines and reliable background jobs. Cares about cost, reliability and simple, maintainable systems.</p>
+    </header>
+
+    <section aria-labelledby="stack">
+      <h2 id="stack">Core stack</h2>
+      <dl>
+        <dt>Languages</dt>
+        <dd>Go</dd>
+        <dt>Cloud and infra</dt>
+        <dd>AWS, Terraform, ECS, EKS, Kubernetes</dd>
+        <dt>CI/CD and GitOps</dt>
+        <dd>GitHub Actions, GitHub OIDC, Argo CD</dd>
+        <dt>GPU and AI infra</dt>
+        <dd>Modal</dd>
+        <dt>Data</dt>
+        <dd>PostgreSQL, Redis</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="work">
+      <h2 id="work">Selected work</h2>
+      <article>
+        <h3>GPU inference cost cut</h3>
+        <p>Moved GPU inference from H100 to L4 GPUs on Modal, about 5x cheaper. Cut a 30-asset build from 2.3 hours to 25 minutes. Brought cost down to about $0.06 per asset.</p>
+      </article>
+      <article>
+        <h3>LLM gateway in Go</h3>
+        <p>One API in front of OpenAI, Anthropic and Gemini. Per-key budgets and model allowlists, so teams control spend and which models each key can use.</p>
+      </article>
+      <article>
+        <h3>AWS infrastructure and CI/CD</h3>
+        <p>AWS infrastructure with Terraform on ECS and EKS. CI/CD with GitHub Actions using GitHub OIDC, so no long-lived cloud keys are stored. Replaced manual SSH deploys with automated pipelines. Added Argo CD for GitOps deploys with easy rollback.</p>
+      </article>
+      <article>
+        <h3>Reliable email system</h3>
+        <p>Sent 70,000+ emails with no lost and no duplicate messages. Built-in retries and crash recovery, so the system resumes safely after a failure.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="good-at">
+      <h2 id="good-at">What he’s good at</h2>
+      <ul>
+        <li>Cutting infrastructure and GPU costs without slowing things down.</li>
+        <li>Making deploys safe, automated and easy to roll back.</li>
+        <li>Building systems that don’t lose data and recover from failures.</li>
+        <li>Putting guardrails (budgets, access control) around LLM usage.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
